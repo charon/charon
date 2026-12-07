@@ -22,7 +22,7 @@ COPY . /src/charon
 COPY --from=node-build /src/charon/dist /src/charon/dist
 WORKDIR /src/charon
 # We want Docker image for build timestamp and version labels to match the ones
-# in the binary so we take them once outside and pass them in.
+# in the binary so we compute them once outside and pass them in.
 ARG BUILD_TIMESTAMP
 ARG VERSION
 ARG CHARON_BUILD_FLAGS
